@@ -7,7 +7,7 @@
 
 using namespace std;
 
-//
+// Local UI/input helper prototypes
 void printMenu();
 int readIntInRange(const string& prompt, int minVal, int maxVal);
 string trimWhitespace(const string& str);
@@ -20,10 +20,10 @@ int main() {
     cout << "----- Website Color Checker: begin -----\n";
     cout << "\n";
     cout << "Welcome to the Website Color Checker! Here you can enter colors by using hexcode or RGB values\n";
-    cout << "and check across 3 different color blindness types to see if the colors you're using are creating\n";
+    cout << "and check for potential issues across 3 different color blindness types to see if the colors you're using are creating\n";
     cout << "potential issues for some users with the most common forms of color blindness.\n";
     cout << "This program is meant to handle a small number of colors and is not suited for scientific work.\n";
-    cout << "The best current use case is to quickly check color distances and contrasts in a very simple way.";
+    cout << "This program is best suited for quickly check color distances and contrasts in a very simple way.";
 
     while (running) {
         printMenu();
@@ -134,7 +134,7 @@ void printMenu() {
     cout << "\n1. Add a color (Hex or RGB)\n"
          << "2. Load 8 test sample colors\n"
          << "3. Specify the color blindness type (do not change to check for all types)\n"
-         << "4. Check color pairs for color seperation scores and flags or warnings (tips on these are provided in the saved report)\n"
+         << "4. Check color pairs for color separation scores and flags or warnings (tips on these are provided in the saved report)\n"
          << "5. Create a save file for this session.\n"
          << "6. Exit to finalize and access your save for this session.\n";
 }
