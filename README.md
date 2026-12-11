@@ -168,93 +168,33 @@ Deuteranopia separation score: 1.56
 Tritanopia separation score: 1.55
 
 Pure_White_BG (#FFFFFF) vs Alert_Red (#FF0000) - Contrast: 4.00:1 - Good color separation
-
   Protanopia separation score: 1.18
-  
   Deuteranopia separation score: 1.11
-  
   Tritanopia separation score: 1.41
 
 Pure_White_BG (#FFFFFF) vs Greedy_Green (#00FF00) - Contrast: 1.37:1 - Low color separation
-
   Protanopia separation score: 1.10
-  
   Deuteranopia separation score: 1.17
-  
   Tritanopia separation score: 1.23
-  
   Web tip: Very low contrast (< 1.5:1) means nearly identical brightness; these colors can blend in grayscale or glare.
 
 Pure_White_BG (#FFFFFF) vs Bold_Blue (#0000FF) - Contrast: 8.59:1 - Good color separation
-
   Protanopia separation score: 1.43
-  
   Deuteranopia separation score: 1.45
-  
   Tritanopia separation score: 1.19
 
 Pure_White_BG (#FFFFFF) vs HighViz_Yellow (#FFFF00) - Contrast: 1.07:1 - Low color separation
-
   Protanopia separation score: 0.76
-  
   Deuteranopia separation score: 0.70
-  
   Tritanopia separation score: 0.77
-  
   Web tip: Very low contrast (< 1.5:1) means nearly identical brightness; these colors can blend in grayscale or glare.
 
 Pure_White_BG (#FFFFFF) vs Muted_Gray (#808080) - Contrast: 3.95:1 - Good color separation
-
   Protanopia separation score: 0.86
-  
   Deuteranopia separation score: 0.86
-  
   Tritanopia separation score: 0.86
 
 Pure_White_BG (#FFFFFF) vs Magenta (#FF00FF) - Contrast: 3.14:1 - Good color separation
-
   Protanopia separation score: 0.66
-  
   Deuteranopia separation score: 0.57
-  
   Tritanopia separation score: 0.65
-
-Dark_Text (#1A1A1A) vs Alert_Red (#FF0000) - Contrast: 4.35:1 - Good color separation
-
-  Protanopia separation score: 0.66
-  
-  Deuteranopia separation score: 0.80
-  
-  Tritanopia separation score: 0.86
-
-Dark_Text (#1A1A1A) vs Greedy_Green (#00FF00) - Contrast: 12.68:1 - Good color separation
-
-  Protanopia separation score: 0.49
-  
-  Deuteranopia separation score: 0.39
-  
-  Tritanopia separation score: 0.50
-
-Dark_Text (#1A1A1A) vs Bold_Blue (#0000FF) - Contrast: 2.03:1 - Low color separation
-
-  Protanopia separation score: 0.67
-  
-  Deuteranopia separation score: 0.61
-  
-  Tritanopia separation score: 0.63
-
-Dark_Text (#1A1A1A) vs HighViz_Yellow (#FFFF00) - Contrast: 16.21:1 - Good color separation
-
-  Protanopia separation score: 1.27
-  
-  Deuteranopia separation score: 1.29
-  
-  Tritanopia separation score: 1.03
-
-Dark_Text (#1A1A1A) vs Muted_Gray (#808080) - Contrast: 4.41:1 - Good color separation
-
-  Protanopia separation score: 0.69
-  
-  Deuteranopia separation score: 0.69
-  
-  Tritanopia separation score: 0.69
